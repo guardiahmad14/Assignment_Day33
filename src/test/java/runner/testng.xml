@@ -1,0 +1,21 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="API Test Suite" verbose="1" parallel="false">
+    <test name="Sport Activity Tests">
+        <classes>
+            <class name="tests.auth.LoginTest"/>
+            <class name="tests.SportActivityTest.SportActivityTest"/>
+            <class name="tests.SportActivityTest.UpdateSportActivityTest"/>
+            <class name="tests.SportActivityTest.GetSportActivityByIdTest"/>
+            <class name="tests.SportActivityTest.DeleteSportActivityByIdTest"/>
+        </classes>
+    </test>
+    <test name="Sport Category Test">
+        <classes>
+            <class name="tests.auth.LoginTest"/>
+            <class name="tests.SportCategory.CreateCategory"/>
+            <class name="tests.SportCategory.GetCategories"/>
+            <class name="tests.SportCategory.UpdateCategory"/>
+            <class name="tests.SportCategory.DeleteCategory"/>
+        </classes>
+    </test>
+</suite>
